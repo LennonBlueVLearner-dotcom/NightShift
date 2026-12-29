@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>夜岗 · 六辆车的通行记录</title>
+<link rel="stylesheet" href="night.css">
+</head>
+<body>
+<header>
+  <a class="mark" href="#"><i aria-hidden="true"></i>夜岗 <span>NIGHT SHIFT</span></a>
+  <nav><a href="#record">逐时回放</a><a href="#routes">接入项目</a></nav>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <p class="kicker">UE 5.9　/　四张蓝图关卡</p>
+      <h1>听到车声之后</h1>
+      <p>六辆车，两个方向，一座窄桥。岗亭听见动静就开灯。只有看清目标，才会停止放行。最后一辆获准通行的车离开后，闸杆才能落下。</p>
+      <p class="intro-note">试玩时按 <kbd>4</kbd> 进入挑战。按住 <kbd>E</kbd> 切断探照灯，八秒电量要分给两批车。过桥的空档记得松手。</p>
+      <a class="cta" href="#record">查看实测曲线　↓</a>
+    </div>
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="Frames/watch.png"><source src="NightShift.mp4" type="video/mp4"></video>
+      <figcaption>独立录像 · UE 实机画面 · 1080p / 30 fps · 无声</figcaption>
+    </figure>
+  </section>
+  <section id="record" class="study">
+    <div class="heading">
+      <div><p class="kicker">01　/　事件与时间</p><h2>同一座桥，九种结果</h2></div>
+      <span class="sub">60 帧固定步长　·　每 0.1 秒取样　·　共 21 秒</span>
+    </div>
+    <div class="cases" id="cases" role="group" aria-label="选择一次测试"></div>
+    <div class="deck">
+      <div class="descriptor">
+        <div><span id="tag"></span><h3 id="title"></h3></div>
+        <p id="why"></p>
+      </div>
+      <div class="metrics">
+        <div><small>岗亭听觉</small><strong id="heard"></strong></div>
+        <div><small>探照灯</small><strong id="lamp"></strong></div>
+        <div><small>发放许可</small><strong id="gate"></strong></div>
+        <div><small>闸杆中心高度</small><strong id="z"></strong></div>
+        <div><small>在途</small><strong id="active"></strong></div>
+        <div><small>已送达</small><strong id="done"></strong></div>
+      </div>
+      <div class="chart">
+        <div class="keys">
+          <span class="mint">最高视觉证据 <b id="evidence"></b></span>
+          <span class="amber">最高警觉 <b id="suspicion"></b></span>
+          <span class="lilac">闸杆开度 <b id="lift"></b></span>
+        </div>
+        <svg id="plot" viewBox="0 0 990 170" role="img" aria-label="视觉证据、警觉和闸杆随时间的实测曲线" preserveAspectRatio="none"></svg>
+        <div class="axis" aria-hidden="true"><span>0s</span><span>3s</span><span>6s</span><span>9s</span><span>12s</span><span>15s</span><span>18s</span><span>21s</span></div>
+        <div class="scrub">
+          <button id="play" type="button">播放</button>
+          <input type="range" id="clock" min="1" max="210" value="30" aria-label="回放时间，单位为十分之一秒">
+          <output id="seconds" for="clock"></output>
+        </div>
+      </div>
+      <div class="footerline">
+        <span id="state"></span>
+        <a id="raw" href="Samples/watch-60.txt">原始日志 ↗</a>
+      </div>
+    </div>
+    <details>
+      <summary>如何读这三条线</summary>
+      <p>薄荷色表示观察者此刻获得的视觉证据。虚线是本关 12% 的警觉起点。每辆车独立积累警觉，达到 100% 才触发识别。图上分别取现存车辆的最大值，两条线的最高点可能来自不同车辆。车辆送达后会移除，曲线随之变化。</p>
+      <p>紫色展示闸杆中心在抬起 222 cm 与落下 48 cm 之间的相对位置。停止发证后，持有许可的车仍可完成行程。请比较「常规」「占用」「中途闯入」在 5.8 至 10.5 秒之间的紫线。</p>
+      <p>这里回放测试宿主采集的游戏时间。图表使用 60 帧测试，顶部录像单独以 30 帧录制。曲线只连接实测采样点，不能据此推断两次采样之间的精确触发时刻。听觉栏保留本轮听到过的事实。</p>
+    </details>
+  </section>
+  <section class="second">
+    <div class="heading"><div><p class="kicker">02　/　通关验证</p><h2>八秒电量，何时断电</h2></div>
+    <a href="Reports/Trials.json">查看 14 组结果 ↗</a></div>
+    <div class="cols">
+      <div>
+        <h3>分两次操作</h3>
+        <p>约在 2.2 至 6.05 秒、8.05 至 11.9 秒按住 E。第一批车离开视野后及时松开，等另一端的车靠近再按。地图固定，时间只适用于这里的出发间隔与车速。</p>
+      </div>
+      <div>
+        <h3>提前耗尽</h3>
+        <p>0.45 秒就开始断电，电量耗尽时第二批车还在过桥。探照灯自动恢复，岗亭停止发证。已经得到许可的车可以驶离，最后一辆留在队列里。</p>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>测试帧率</th><th>分段送达</th><th>剩余电量</th><th>过早断电送达</th><th>警报</th></tr></thead>
+      <tbody>
+        <tr><td>30 fps</td><td>6 / 6</td><td>0.3 s</td><td>5 / 6</td><td>触发</td></tr>
+        <tr><td>60 fps</td><td>6 / 6</td><td>0.3 s</td><td>5 / 6</td><td>触发</td></tr>
+        <tr><td>120 fps</td><td>6 / 6</td><td>0.3 s</td><td>5 / 6</td><td>触发</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="second" id="routes">
+    <p class="kicker">03　/　交给自己的项目</p>
+    <h2>三处可以独立改的蓝图连接</h2>
+    <div class="cols three">
+      <div><h3>PortEcho</h3><p>通行许可触发动静。调通风口开度、密封和听觉阈值，观察岗亭什么时候开灯。</p></div>
+      <div><h3>ShadeWatch</h3><p>代理灯跟随探照灯。调目标探针、观察角和识别时间，保留逐车独立的记忆。</p></div>
+      <div><h3>OneLane</h3><p>先停发许可，再检查在途车辆和 Pawn 占用。闸杆每次下降前都重新确认。</p></div>
+    </div>
+    <p class="fine">范围为 Win64 单机样例。声音是 AI 事件，视觉采用代理灯和遮挡射线。窄桥固定且水平。地图和插件可在 UE 5.9 中编辑。完整工程、移植包与运行包见本机交付说明。</p>
+    <div class="refs"><a href="../接入说明.md">蓝图接入 ↗</a><a href="Reports/Editor.json">编辑器 ↗</a><a href="Reports/Migration.json">迁移 ↗</a><a href="Reports/Win64.json">Win64 烘焙 ↗</a></div>
+  </section>
+</main>
+<footer>夜岗　/　NIGHT SHIFT　 ·　PortEcho　+　ShadeWatch　+　OneLane</footer>
+<script src="runs.js"></script><script src="night.js"></script>
+</body>
+</html>

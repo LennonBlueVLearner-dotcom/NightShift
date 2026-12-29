@@ -1,0 +1,31 @@
+{
+  "sha256": "5b9891ed6b20672308239078e20c17bbc01a064e2ca787192e436f2be38c9557",
+  "frames": 900,
+  "seconds": 30,
+  "clips": [
+    {
+      "clip": "watch",
+      "first": 12,
+      "frames": 210,
+      "fps": 30
+    },
+    {
+      "clip": "sealed",
+      "first": 34,
+      "frames": 135,
+      "fps": 30
+    },
+    {
+      "clip": "cover",
+      "first": 34,
+      "frames": 135,
+      "fps": 30
+    },
+    {
+      "clip": "timed",
+      "first": 12,
+      "frames": 420,
+      "fps": 30
+    }
+  ]
+}

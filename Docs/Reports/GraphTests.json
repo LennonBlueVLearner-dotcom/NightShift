@@ -1,0 +1,61 @@
+[
+  {
+    "map": "NS_Exposed",
+    "case": "default",
+    "sequence": "AA",
+    "counts": {
+      "queued": 6,
+      "admitted": 2,
+      "heard": 2,
+      "detected": 2,
+      "delivered": 2,
+      "locked": 1
+    },
+    "peak": 2,
+    "locked": true,
+    "map_sha256": "e10f610913ffc8e483132643c7957c9e70712ea2e00c7d08d322fffbda33184f"
+  },
+  {
+    "map": "NS_Sealed",
+    "case": "default",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "delivered": 6
+    },
+    "peak": 3,
+    "locked": false,
+    "map_sha256": "ad32f53018d1f6a0f1c1324090e3047369f29050287cebf8d1b4eacc82ced779"
+  },
+  {
+    "map": "NS_Cover",
+    "case": "default",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "delivered": 6
+    },
+    "peak": 3,
+    "locked": false,
+    "map_sha256": "37df92ebec51b48ed8f89031675d2193393579106d8d12b86ee68674ed57b217"
+  },
+  {
+    "map": "NS_Trial",
+    "case": "default",
+    "sequence": "AA",
+    "counts": {
+      "queued": 6,
+      "admitted": 2,
+      "heard": 2,
+      "detected": 2,
+      "delivered": 2,
+      "locked": 1
+    },
+    "peak": 2,
+    "locked": true,
+    "map_sha256": "84efe81fb34e45844d4c46b32f8a1e9a81548b715281d6193b9e060d6f4e8415"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "archive": "NightShift-Ready-UE5.9-Win64.zip",
+  "sha256": "0cb7d0adde80aad89ddfc40b7020e04606e540e32af1fdbefa362b5d7b040934",
+  "mode": "Editor",
+  "maps": [
+    {
+      "map": "NS_Exposed",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true
+    },
+    {
+      "map": "NS_Sealed",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false
+    },
+    {
+      "map": "NS_Cover",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "heard": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false
+    },
+    {
+      "map": "NS_Trial",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true
+    }
+  ]
+}

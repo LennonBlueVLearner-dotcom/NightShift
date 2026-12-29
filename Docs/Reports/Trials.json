@@ -1,0 +1,400 @@
+{
+  "watch-60": {
+    "map": "NS_Exposed",
+    "case": "default",
+    "sequence": "AA",
+    "counts": {
+      "queued": 6,
+      "admitted": 2,
+      "heard": 2,
+      "detected": 2,
+      "delivered": 2,
+      "locked": 1
+    },
+    "peak": 2,
+    "locked": true,
+    "trial": "watch",
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.77737,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": 2.8,
+      "locked": 6.3
+    }
+  },
+  "sealed-60": {
+    "map": "NS_Sealed",
+    "case": "default",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "delivered": 6
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "sealed",
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.06141,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": null,
+      "lit": null,
+      "open": null,
+      "locked": null
+    }
+  },
+  "cover-60": {
+    "map": "NS_Cover",
+    "case": "default",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "delivered": 6
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "cover",
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.0,
+      "evidence": 0.0,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": null,
+      "locked": null
+    }
+  },
+  "cut-60": {
+    "map": "NS_Exposed",
+    "case": "cut",
+    "sequence": "AAABBB",
+    "counts": {
+      "power_off": 1,
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "delivered": 6,
+      "power_on": 1
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "cut",
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.06141,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 17.1,
+      "open": null,
+      "locked": null
+    }
+  },
+  "resume-60": {
+    "map": "NS_Exposed",
+    "case": "resume",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "detected": 2,
+      "delivered": 6,
+      "locked": 1,
+      "power_off": 1,
+      "resumed": 1,
+      "power_on": 1
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "resume",
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.77737,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": 2.8,
+      "locked": 6.3
+    }
+  },
+  "timed-60": {
+    "map": "NS_Trial",
+    "case": "timed",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "power_off": 2,
+      "delivered": 6,
+      "power_on": 2
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "timed",
+    "reserve": 0.3,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.06141,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": null,
+      "locked": null
+    }
+  },
+  "early-60": {
+    "map": "NS_Trial",
+    "case": "early",
+    "sequence": "AAABB",
+    "counts": {
+      "power_off": 1,
+      "queued": 6,
+      "admitted": 5,
+      "heard": 5,
+      "delivered": 5,
+      "empty": 1,
+      "detected": 2,
+      "power_on": 2,
+      "locked": 1
+    },
+    "peak": 3,
+    "locked": true,
+    "trial": "early",
+    "reserve": 0.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.78095,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 8.5,
+      "open": 8.8,
+      "locked": 12.1
+    }
+  },
+  "occupant-60": {
+    "map": "NS_Exposed",
+    "case": "default",
+    "sequence": "AA",
+    "counts": {
+      "queued": 6,
+      "admitted": 2,
+      "heard": 2,
+      "detected": 2,
+      "delivered": 2,
+      "locked": 1
+    },
+    "peak": 2,
+    "locked": true,
+    "trial": "occupant",
+    "held_seconds": 4.2,
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.77737,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": 2.8,
+      "locked": 10.5
+    }
+  },
+  "intrusion-60": {
+    "map": "NS_Exposed",
+    "case": "intrusion",
+    "sequence": "AA",
+    "counts": {
+      "queued": 6,
+      "admitted": 2,
+      "heard": 2,
+      "detected": 2,
+      "delivered": 2,
+      "retracted": 1,
+      "locked": 1
+    },
+    "peak": 2,
+    "locked": true,
+    "trial": "intrusion",
+    "held_seconds": 4.0,
+    "reserve": 8.0,
+    "fps": 60,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.77737,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": 2.8,
+      "locked": 10.5
+    }
+  },
+  "cycle-60": {
+    "case": "cycle",
+    "levels": [
+      "NS_Exposed",
+      "NS_Sealed",
+      "NS_Cover",
+      "NS_Cover",
+      "NS_Trial",
+      "NS_Exposed"
+    ]
+  },
+  "timed-30": {
+    "map": "NS_Trial",
+    "case": "timed",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "power_off": 2,
+      "delivered": 6,
+      "power_on": 2
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "timed",
+    "reserve": 0.3,
+    "fps": 30,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.06139,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": null,
+      "locked": null
+    }
+  },
+  "early-30": {
+    "map": "NS_Trial",
+    "case": "early",
+    "sequence": "AAABB",
+    "counts": {
+      "power_off": 1,
+      "queued": 6,
+      "admitted": 5,
+      "heard": 5,
+      "delivered": 5,
+      "empty": 1,
+      "detected": 2,
+      "power_on": 2,
+      "locked": 1
+    },
+    "peak": 3,
+    "locked": true,
+    "trial": "early",
+    "reserve": 0.0,
+    "fps": 30,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.78074,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 8.6,
+      "open": 8.8,
+      "locked": 12.2
+    }
+  },
+  "timed-120": {
+    "map": "NS_Trial",
+    "case": "timed",
+    "sequence": "AAABBB",
+    "counts": {
+      "queued": 6,
+      "admitted": 6,
+      "heard": 6,
+      "power_off": 2,
+      "delivered": 6,
+      "power_on": 2
+    },
+    "peak": 3,
+    "locked": false,
+    "trial": "timed",
+    "reserve": 0.3,
+    "fps": 120,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.0614,
+      "suspicion": 0.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 1.2,
+      "open": null,
+      "locked": null
+    }
+  },
+  "early-120": {
+    "map": "NS_Trial",
+    "case": "early",
+    "sequence": "AAABB",
+    "counts": {
+      "power_off": 1,
+      "queued": 6,
+      "admitted": 5,
+      "heard": 5,
+      "delivered": 5,
+      "empty": 1,
+      "detected": 2,
+      "power_on": 2,
+      "locked": 1
+    },
+    "peak": 3,
+    "locked": true,
+    "trial": "early",
+    "reserve": 0.0,
+    "fps": 120,
+    "max": {
+      "exposure": 0.83,
+      "evidence": 0.78093,
+      "suspicion": 1.0
+    },
+    "first_s": {
+      "heard": 1.2,
+      "lit": 8.45,
+      "open": 8.8,
+      "locked": 12.1
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "FileVersion": 3,
+    "Version": 100,
+    "VersionName": "1.0.0",
+    "FriendlyName": "OneLane",
+    "Description": "Fair turn-taking and monitored clearance for single-lane AI passages.",
+    "Category": "AI",
+    "CreatedBy": "",
+    "CreatedByURL": "",
+    "DocsURL": "",
+    "MarketplaceURL": "",
+    "SupportURL": "",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "OneLane",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "EnabledByDefault": false
+}

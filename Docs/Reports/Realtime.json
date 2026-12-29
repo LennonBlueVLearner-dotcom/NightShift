@@ -1,0 +1,145 @@
+{
+  "renderer": "D3D11",
+  "viewport": "1440x810",
+  "timestep": "variable",
+  "frameRateCap": 90,
+  "offscreen": true,
+  "seconds": 17,
+  "maps": [
+    {
+      "map": "NS_Exposed",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true,
+      "events": [
+        "[2026.12.29-10.13.22:803][103]LogBlueprintUserMessages: [BP_Courier_C_0] NS queued",
+        "[2026.12.29-10.13.22:814][104]LogBlueprintUserMessages: [BP_Courier_C_0] NS admitted",
+        "[2026.12.29-10.13.22:814][104]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.13.22:870][109]LogBlueprintUserMessages: [BP_Courier_C_3] NS queued",
+        "[2026.12.29-10.13.22:970][118]LogBlueprintUserMessages: [BP_Courier_C_1] NS queued",
+        "[2026.12.29-10.13.23:048][125]LogBlueprintUserMessages: [BP_Courier_C_4] NS queued",
+        "[2026.12.29-10.13.23:148][134]LogBlueprintUserMessages: [BP_Courier_C_2] NS queued",
+        "[2026.12.29-10.13.23:214][140]LogBlueprintUserMessages: [BP_Courier_C_5] NS queued",
+        "[2026.12.29-10.13.24:026][213]LogBlueprintUserMessages: [BP_Courier_C_1] NS admitted",
+        "[2026.12.29-10.13.24:026][213]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.13.24:347][242]LogBlueprintUserMessages: [BP_Courier_C_0] NS detected",
+        "[2026.12.29-10.13.25:604][355]LogBlueprintUserMessages: [BP_Courier_C_1] NS detected",
+        "[2026.12.29-10.13.26:159][405]LogBlueprintUserMessages: [BP_Courier_C_0] NS delivered",
+        "[2026.12.29-10.13.27:404][517]LogBlueprintUserMessages: [BP_Courier_C_1] NS delivered",
+        "[2026.12.29-10.13.27:848][557]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS locked"
+      ]
+    },
+    {
+      "map": "NS_Sealed",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false,
+      "events": [
+        "[2026.12.29-10.13.43:175][103]LogBlueprintUserMessages: [BP_Courier_C_0] NS queued",
+        "[2026.12.29-10.13.43:187][104]LogBlueprintUserMessages: [BP_Courier_C_0] NS admitted",
+        "[2026.12.29-10.13.43:253][110]LogBlueprintUserMessages: [BP_Courier_C_3] NS queued",
+        "[2026.12.29-10.13.43:354][119]LogBlueprintUserMessages: [BP_Courier_C_1] NS queued",
+        "[2026.12.29-10.13.43:420][125]LogBlueprintUserMessages: [BP_Courier_C_4] NS queued",
+        "[2026.12.29-10.13.43:520][134]LogBlueprintUserMessages: [BP_Courier_C_2] NS queued",
+        "[2026.12.29-10.13.43:587][140]LogBlueprintUserMessages: [BP_Courier_C_5] NS queued",
+        "[2026.12.29-10.13.44:398][213]LogBlueprintUserMessages: [BP_Courier_C_1] NS admitted",
+        "[2026.12.29-10.13.45:643][325]LogBlueprintUserMessages: [BP_Courier_C_2] NS admitted",
+        "[2026.12.29-10.13.46:532][405]LogBlueprintUserMessages: [BP_Courier_C_0] NS delivered",
+        "[2026.12.29-10.13.47:776][517]LogBlueprintUserMessages: [BP_Courier_C_1] NS delivered",
+        "[2026.12.29-10.13.49:020][629]LogBlueprintUserMessages: [BP_Courier_C_2] NS delivered",
+        "[2026.12.29-10.13.49:020][629]LogBlueprintUserMessages: [BP_Courier_C_3] NS admitted",
+        "[2026.12.29-10.13.50:232][738]LogBlueprintUserMessages: [BP_Courier_C_4] NS admitted",
+        "[2026.12.29-10.13.51:476][850]LogBlueprintUserMessages: [BP_Courier_C_5] NS admitted",
+        "[2026.12.29-10.13.52:366][930]LogBlueprintUserMessages: [BP_Courier_C_3] NS delivered",
+        "[2026.12.29-10.13.53:610][ 42]LogBlueprintUserMessages: [BP_Courier_C_4] NS delivered",
+        "[2026.12.29-10.13.54:855][154]LogBlueprintUserMessages: [BP_Courier_C_5] NS delivered"
+      ]
+    },
+    {
+      "map": "NS_Cover",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "heard": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false,
+      "events": [
+        "[2026.12.29-10.14.04:166][103]LogBlueprintUserMessages: [BP_Courier_C_0] NS queued",
+        "[2026.12.29-10.14.04:177][104]LogBlueprintUserMessages: [BP_Courier_C_0] NS admitted",
+        "[2026.12.29-10.14.04:177][104]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.04:234][109]LogBlueprintUserMessages: [BP_Courier_C_3] NS queued",
+        "[2026.12.29-10.14.04:333][118]LogBlueprintUserMessages: [BP_Courier_C_1] NS queued",
+        "[2026.12.29-10.14.04:400][124]LogBlueprintUserMessages: [BP_Courier_C_4] NS queued",
+        "[2026.12.29-10.14.04:500][133]LogBlueprintUserMessages: [BP_Courier_C_2] NS queued",
+        "[2026.12.29-10.14.04:566][139]LogBlueprintUserMessages: [BP_Courier_C_5] NS queued",
+        "[2026.12.29-10.14.05:389][213]LogBlueprintUserMessages: [BP_Courier_C_1] NS admitted",
+        "[2026.12.29-10.14.05:389][213]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.06:633][325]LogBlueprintUserMessages: [BP_Courier_C_2] NS admitted",
+        "[2026.12.29-10.14.06:633][325]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.07:522][405]LogBlueprintUserMessages: [BP_Courier_C_0] NS delivered",
+        "[2026.12.29-10.14.08:767][517]LogBlueprintUserMessages: [BP_Courier_C_1] NS delivered",
+        "[2026.12.29-10.14.10:011][629]LogBlueprintUserMessages: [BP_Courier_C_2] NS delivered",
+        "[2026.12.29-10.14.10:012][629]LogBlueprintUserMessages: [BP_Courier_C_3] NS admitted",
+        "[2026.12.29-10.14.10:012][629]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.11:223][738]LogBlueprintUserMessages: [BP_Courier_C_4] NS admitted",
+        "[2026.12.29-10.14.11:223][738]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.12:466][850]LogBlueprintUserMessages: [BP_Courier_C_5] NS admitted",
+        "[2026.12.29-10.14.12:466][850]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.13:355][930]LogBlueprintUserMessages: [BP_Courier_C_3] NS delivered",
+        "[2026.12.29-10.14.14:600][ 42]LogBlueprintUserMessages: [BP_Courier_C_4] NS delivered",
+        "[2026.12.29-10.14.15:845][154]LogBlueprintUserMessages: [BP_Courier_C_5] NS delivered"
+      ]
+    },
+    {
+      "map": "NS_Trial",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true,
+      "events": [
+        "[2026.12.29-10.14.24:873][103]LogBlueprintUserMessages: [BP_Courier_C_0] NS queued",
+        "[2026.12.29-10.14.24:884][104]LogBlueprintUserMessages: [BP_Courier_C_0] NS admitted",
+        "[2026.12.29-10.14.24:884][104]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.24:940][109]LogBlueprintUserMessages: [BP_Courier_C_3] NS queued",
+        "[2026.12.29-10.14.25:039][118]LogBlueprintUserMessages: [BP_Courier_C_1] NS queued",
+        "[2026.12.29-10.14.25:117][125]LogBlueprintUserMessages: [BP_Courier_C_4] NS queued",
+        "[2026.12.29-10.14.25:217][134]LogBlueprintUserMessages: [BP_Courier_C_2] NS queued",
+        "[2026.12.29-10.14.25:284][140]LogBlueprintUserMessages: [BP_Courier_C_5] NS queued",
+        "[2026.12.29-10.14.26:095][213]LogBlueprintUserMessages: [BP_Courier_C_1] NS admitted",
+        "[2026.12.29-10.14.26:095][213]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS heard",
+        "[2026.12.29-10.14.26:428][243]LogBlueprintUserMessages: [BP_Courier_C_0] NS detected",
+        "[2026.12.29-10.14.27:673][355]LogBlueprintUserMessages: [BP_Courier_C_1] NS detected",
+        "[2026.12.29-10.14.28:229][405]LogBlueprintUserMessages: [BP_Courier_C_0] NS delivered",
+        "[2026.12.29-10.14.29:473][517]LogBlueprintUserMessages: [BP_Courier_C_1] NS delivered",
+        "[2026.12.29-10.14.29:929][558]LogBlueprintUserMessages: [BP_ShiftGate_C_0] NS locked"
+      ]
+    }
+  ]
+}

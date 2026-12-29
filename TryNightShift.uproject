@@ -1,0 +1,20 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Samples",
+    "Description": "OneLane / PortEcho / ShadeWatch",
+    "Plugins": [
+        {
+            "Name": "OneLane",
+            "Enabled": true
+        },
+        {
+            "Name": "PortEcho",
+            "Enabled": true
+        },
+        {
+            "Name": "ShadeWatch",
+            "Enabled": true
+        }
+    ]
+}

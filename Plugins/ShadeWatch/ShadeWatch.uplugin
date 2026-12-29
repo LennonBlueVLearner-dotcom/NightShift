@@ -1,0 +1,22 @@
+{
+    "FileVersion": 3,
+    "Version": 100,
+    "VersionName": "1.0.0",
+    "FriendlyName": "ShadeWatch",
+    "Description": "Exposure and partial cover queries with time-based alertness for AI.",
+    "Category": "Gameplay",
+    "CreatedBy": "",
+    "CreatedByURL": "",
+    "DocsURL": "",
+    "MarketplaceURL": "",
+    "SupportURL": "",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "ShadeWatch",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "EnabledByDefault": false
+}

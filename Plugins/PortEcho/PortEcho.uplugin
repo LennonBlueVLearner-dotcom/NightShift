@@ -1,0 +1,22 @@
+{
+    "FileVersion": 3,
+    "Version": 100,
+    "VersionName": "1.0.0",
+    "FriendlyName": "PortEcho",
+    "Description": "Door-aware indoor audio paths and listener-specific investigation clues.",
+    "Category": "Gameplay",
+    "CreatedBy": "",
+    "CreatedByURL": "",
+    "DocsURL": "",
+    "MarketplaceURL": "",
+    "SupportURL": "",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "PortEcho",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "EnabledByDefault": false
+}

@@ -1,0 +1,24 @@
+/.work/
+/Saved/
+/Binaries/
+/Build/
+/Intermediate/
+/DerivedDataCache/
+**/__pycache__/
+*.pyc
+.vs/
+*.sln
+*.user
+/Release/
+
+# Local credentials and build artifacts
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.pfx
+*.log
+*.zip

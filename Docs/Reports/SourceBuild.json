@@ -1,0 +1,62 @@
+{
+  "sha256": "ac9d2b6ddd1ed59c40764395706b33264cb0e0b0cd6719c19039ad6cb66a9d85",
+  "target": "Win64 Development",
+  "precompiled": false,
+  "maps": [
+    {
+      "map": "NS_Exposed",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true
+    },
+    {
+      "map": "NS_Sealed",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false
+    },
+    {
+      "map": "NS_Cover",
+      "case": "default",
+      "sequence": "AAABBB",
+      "counts": {
+        "queued": 6,
+        "admitted": 6,
+        "heard": 6,
+        "delivered": 6
+      },
+      "peak": 3,
+      "locked": false
+    },
+    {
+      "map": "NS_Trial",
+      "case": "default",
+      "sequence": "AA",
+      "counts": {
+        "queued": 6,
+        "admitted": 2,
+        "heard": 2,
+        "detected": 2,
+        "delivered": 2,
+        "locked": 1
+      },
+      "peak": 2,
+      "locked": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Tools",
+    "Description": "Editor-only generator for portable NightShift sample Blueprints",
+    "Modules": [
+        { "Name": "ShiftKit", "Type": "Runtime", "TargetAllowList": ["Editor"], "LoadingPhase": "Default" }
+    ],
+    "Plugins": [
+        { "Name": "PortEcho", "Enabled": true },
+        { "Name": "ShadeWatch", "Enabled": true },
+        { "Name": "OneLane", "Enabled": true },
+        { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] }
+    ]
+}
